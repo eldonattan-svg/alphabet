@@ -1,0 +1,11 @@
+alphabet="a"
+alphabet="b"
+alphabet="c"
+alphabet="d"
+alphabet="e"
+alphabet="f"
+alphabet="g"
+alphabet="!"
+alphabet="@"
+print("true")
+print("false")
